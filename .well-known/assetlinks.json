@@ -5,6 +5,19 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "eu.nisico.steply",
+      "sha256_cert_fingerprints": [
+        "BF:88:8D:75:99:52:FF:CB:EB:29:15:CB:09:A0:57:C3:56:8D:78:09:E7:41:56:86:0B:A3:39:EC:F5:DF:47:E1",
+        "6C:7F:41:63:AC:67:C5:5F:28:20:6C:4C:9B:CB:A7:D8:9F:AC:80:20:38:06:A0:66:9A:F7:86:13:CA:38:FF:FB"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "eu.nisico.steply.review",
       "sha256_cert_fingerprints": [
         "FE:49:41:A1:92:45:39:28:00:D7:AB:AA:AC:A1:58:BE:28:2D:75:CC:92:33:8C:AA:60:3D:98:E2:9A:F9:81:90"
