@@ -306,3 +306,61 @@ footer .legal{border-top:1px solid var(--hair);margin-top:32px;padding-top:20px;
 .author{display:flex;gap:14px;align-items:flex-start;margin:28px 0 8px}
 .author img{border-radius:14px;flex:none}.author p{margin:0;color:var(--muted)}.author b{color:var(--ink)}
 .howto{padding-left:1.2em}.howto li{margin:10px 0}
+
+/* Printable pages (/printables/<slug>/, 5 Dec 2026): a white paper sheet on screen; on paper (A4 or US Letter) only the
+   sheet prints, one sheet per page, black on white with light tints. Sizes in mm for print, px on screen. */
+.pr-h1{font-size:clamp(2rem,5vw,3.2rem)}
+.pr-how{margin-top:20px;max-width:760px}.pr-how ol,.pr-how ul{margin:6px 0 0;padding-left:1.3em;color:var(--muted)}.pr-how li{margin:4px 0}
+.pr-tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:22px 0 8px}.pr-tools .stores{margin:0}
+.pr-tile{overflow:hidden}.pr-tile img{width:64px;height:64px}
+.pr-after{margin-top:22px}
+.sheet{background:#fff;color:#1F2A2E;max-width:860px;margin:28px 0 0;padding:34px 36px 22px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(60,45,20,.12);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet h2{font-size:1.9rem;margin:0;color:#1F2A2E}.sheet h3{color:#1F2A2E}
+.pr-title{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:2px solid #1F2A2E;padding-bottom:10px;margin-bottom:18px}
+.pr-line{font-size:1rem;color:#3d3a35}
+.pr-frame{position:relative;border:2px dashed #7d776c;border-radius:14px;background:#fff;min-height:120px}
+.pr-frame span{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:.8rem;color:#625D55}
+.pr-frame.x::after{content:"\00D7";position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;border:1.5px solid #625D55;color:#625D55;font:700 17px/19px Inter,sans-serif;text-align:center;background:#fff}
+.pr-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pr-col{display:flex;flex-direction:column;gap:12px}
+.pr-head{margin:0;padding:8px 10px;border-radius:12px;font-size:1.05rem;text-align:center;border:1.5px solid #1F2A2E}
+.pr-head.same{background:#DDEBE3}.pr-head.changed{background:#F6E1CF}.pr-head.new{background:#F7ECCB}.pr-head.still{background:#DFEBF2;margin-top:18px;text-align:left}
+.pr-pair{display:flex;align-items:center;gap:6px}.pr-pair .pr-frame{flex:1}
+.pr-arrow{font:800 1.4rem/1 Manrope,sans-serif;color:#1F2A2E}
+.pr-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px}.pr-frame.strip{min-height:96px}
+.pr-credit{font-size:.72rem;color:#625D55;text-align:center;margin:16px 0 0}
+.pr-cutgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pr-cut{border:1.5px dashed #1F2A2E;border-radius:10px;padding:8px;text-align:center;font-weight:700;font-size:.95rem}
+.pr-cut img{width:100%;height:auto;border-radius:8px;display:block;margin-bottom:4px}
+.pr-note{margin-top:16px;font-size:.9rem;color:#3d3a35}.pr-note ol{margin:4px 0 0;padding-left:1.3em}
+.pr-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pr-step{position:relative;border:1.5px solid #cfc6b6;border-radius:14px;padding:10px;text-align:center}
+.pr-step img{width:100%;height:auto;border-radius:10px;display:block}
+.pr-step p{margin:8px 0 0;font:700 1.02rem/1.3 Manrope,Inter,sans-serif;color:#1F2A2E}
+.pr-num{position:absolute;top:6px;left:6px;min-width:28px;height:28px;padding:0 6px;border-radius:999px;background:#fff;border:1.5px solid #1F2A2E;font:800 .9rem/25px Manrope,sans-serif}
+.pr-step.then{border:2px solid #26646B;background:#EEF5F4}.pr-step.then .pr-num{color:#26646B;border-color:#26646B}
+.pr-helps{margin-top:18px;border:2px solid #1F2A2E;border-radius:16px;padding:12px 14px}
+.pr-helps h3{margin:0 0 10px;font-size:1.15rem}
+.pr-helprow{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.pr-help{text-align:center;font-size:.85rem;font-weight:600}
+.pr-help img{width:100%;height:auto;border-radius:10px;display:block;margin-bottom:4px}
+.pr-help .pr-frame{min-height:0;aspect-ratio:1;margin-bottom:4px}
+.pr-break{margin-top:36px}
+@media (max-width:700px){.sheet{padding:18px 14px}.pr-steps{grid-template-columns:repeat(2,1fr)}.pr-helprow{grid-template-columns:repeat(3,1fr)}.pr-cutgrid{grid-template-columns:repeat(3,1fr)}.pr-cols{gap:8px}.pr-strip{gap:6px}.pr-frame.strip{min-height:60px}.sheet h2{font-size:1.4rem}}
+@media print{
+  @page{margin:12mm}
+  html,body{background:#fff!important;color:#000}
+  .skip,header.top,footer,.noprint{display:none!important}
+  .pr-page section{padding:0}.pr-page .wrap{max-width:none;padding:0}
+  .sheet{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0;font-size:11pt;break-inside:avoid}
+  .pr-break{break-before:page;margin-top:0}
+  .sheet h2{font-size:20pt}.pr-title{margin-bottom:5mm;padding-bottom:2mm}
+  .pr-cols{gap:5mm}.pr-col{gap:3mm}.pr-head{font-size:12pt;padding:1.5mm}
+  .pr-board .pr-col>.pr-frame,.pr-pair{height:50mm;min-height:0}.pr-pair .pr-frame{height:100%;min-height:0}
+  .pr-head.still{margin-top:5mm}.pr-strip{gap:3mm;margin-top:3mm}.pr-frame.strip{min-height:0;height:36mm}
+  .pr-cutgrid{gap:3mm}.pr-cut{padding:2mm;font-size:10pt}.pr-cut img{width:30mm;margin:0 auto 1mm}
+  .pr-note{font-size:9.5pt;margin-top:4mm}
+  .pr-steps{gap:3mm}.pr-step{padding:2.5mm}.pr-step p{font-size:13pt}
+  .pr-helps{margin-top:5mm;padding:3mm 4mm}.pr-helps h3{font-size:13pt;margin-bottom:2mm}.pr-help{font-size:9.5pt}
+  .pr-credit{font-size:7.5pt;margin-top:4mm}
+}
